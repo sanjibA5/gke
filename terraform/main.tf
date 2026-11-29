@@ -1,4 +1,5 @@
 module "network" {
+  #  calling network module
   source       = "./modules/network"
   project_id   = var.project_id
   region       = var.region
