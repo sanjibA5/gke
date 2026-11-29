@@ -9,6 +9,7 @@ module "network" {
 }
 
 module "gke" {
+  # calling gke moduele 
   source       = "./modules/gke"
   project_id   = var.project_id
   region       = var.region
